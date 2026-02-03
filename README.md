@@ -5,7 +5,7 @@
 The objective of this project is to learn AWS core concepts and practice both:
 - Manual EC2 instance creation using the AWS Management Console
 - Automated EC2 provisioning using Terraform (Infrastructure as Code)
-
+---
 ##  AWS Core Concepts
 
 Before creating any resources, I studied the following AWS concepts:
@@ -35,19 +35,19 @@ Used for backend servers or databases.
 
 ---
 
-### 🔹 AMI (Amazon Machine Image)
+###  AMI (Amazon Machine Image)
 An AMI is a template with the OS and basic software.  
 I used **Amazon Linux 2 AMI** to launch my EC2 instance.
 
 ---
 
-### 🔹 EC2 (Elastic Compute Cloud)
+###  EC2 (Elastic Compute Cloud)
 EC2 provides virtual servers in the cloud.  
 I launched a `t3.micro` instance (Free Tier eligible).
 
 ---
 
-### 🔹 Security Group
+###  Security Group
 A Security Group is a virtual firewall.  
 I allowed:
 • SSH – Port 22  
@@ -55,17 +55,17 @@ I allowed:
 
 ---
 
-### 🔹 Key Pair
+###  Key Pair
 A Key Pair is used to securely connect to an EC2 instance using SSH.
 
 ---
 
-### 🔹 IAM (Identity and Access Management)
+###  IAM (Identity and Access Management)
 IAM controls access to AWS resources.  
 
 ---
 ##  Part 1: Launch EC2 Manually (AWS Console)
-## Part 2: Provision EC2 Using Terraform
+##  Part 2: Provision EC2 Using Terraform
 
 ### Tools Used
 • Terraform  
